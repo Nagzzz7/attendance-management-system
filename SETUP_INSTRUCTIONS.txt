@@ -1,0 +1,69 @@
+SMART ATTENDANCE SYSTEM - SETUP INSTRUCTIONS
+=============================================
+
+Thank you for using Smart Attendance System by Team aegisAI!
+
+STEP 1: INSTALL PYTHON
+-----------------------
+1. Download Python 3.8 or higher from: https://www.python.org/downloads/
+2. During installation, CHECK the box "Add Python to PATH"
+3. Complete the installation
+
+STEP 2: INSTALL DEPENDENCIES
+-----------------------------
+1. Open the Smart_Attendance_System folder
+2. Double-click "INSTALL.bat"
+3. Wait for installation to complete (5-10 minutes)
+4. You should see "SUCCESS! Installation complete!"
+
+STEP 3: RUN THE APPLICATION
+---------------------------
+1. Double-click "START.bat"
+2. The application window will open!
+
+STEP 4: FIRST TIME SETUP
+------------------------
+1. Click "Admin Login"
+2. Enter password: admin123
+3. Click "Add New Student" to add students
+4. Or place student images in faces/known_faces/ folder
+   Format: roll_name.jpg (e.g., 107_john.jpg)
+
+QUICK START:
+-----------
+- Add students via Admin Panel
+- Click "Start Manual Mode" to test
+- Reports will be sent to Telegram automatically
+
+TROUBLESHOOTING:
+---------------
+If INSTALL.bat or START.bat don't work:
+
+1. Open Command Prompt (cmd)
+2. Navigate to folder:
+   cd path\to\Smart_Attendance_System
+3. Install dependencies:
+   pip install -r requirements.txt
+4. Run application:
+   python main.py
+
+DOCUMENTATION:
+-------------
+- README.md - Complete documentation
+- QUICKSTART.md - Quick start guide
+- NEW_FEATURES.md - Latest features
+- HOW_TO_SHARE.md - How to share this project
+
+CONFIGURATION:
+-------------
+- Admin password: Change in utils/admin.py
+- Telegram bot: Update token in utils/telegram.py
+- Timetable: Modify in utils/scheduler.py
+
+SUPPORT:
+-------
+Check the documentation files for detailed help!
+
+=============================================
+Team aegisAI - Smart Attendance System
+=============================================
